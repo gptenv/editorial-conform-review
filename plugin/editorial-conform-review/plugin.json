@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "editorial-conform-review",
+  "version": "1.0.0",
+  "description": "Compare editorial EDLs.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/editorial-conform-review",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Editorial Conform Review",
+        "shortDescription": "Compare EDLs",
+        "longDescription": "Compare video EDL source frame mappings.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Compare these editorial EDLs.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
