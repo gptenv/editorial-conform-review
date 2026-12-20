@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/editorial-conform-review",
+  "title": "Editorial Conform Review",
+  "description": "Compare straight-cut video EDLs and export conform evidence.",
+  "version": "1.0.0",
+  "repository": {"url":"https://github.com/gptenv/editorial-conform-review","source":"github"},
+  "remotes": [{"type":"streamable-http","url":"https://editorial-conform-review.pages.dev/mcp"}]
+}
